@@ -1,4 +1,4 @@
-# STATUS — SigmaOS-ctrlaltdel
+# STATUS — SigmaOS-SigmaOS-ctrlaltdel
 
 - **State**: implemented, oracle-verified (util-linux 2.41.3).
 - **Differential**: 43/43 invocations byte-identical (stdout+stderr+rc)

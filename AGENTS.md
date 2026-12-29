@@ -1,4 +1,4 @@
-# AGENTS.md — ctrlaltdel
+# AGENTS.md — SigmaOS-ctrlaltdel
 
 ## Build & Test
 

@@ -1,4 +1,4 @@
-# SigmaOS-ctrlaltdel
+# SigmaOS-SigmaOS-ctrlaltdel
 
 `ctrlaltdel` — set the function of the Ctrl-Alt-Del combination.
 Faithful port of util-linux `sys-utils/ctrlaltdel.c` (v2.41.3).
