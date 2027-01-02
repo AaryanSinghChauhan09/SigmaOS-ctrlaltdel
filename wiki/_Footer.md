@@ -1,0 +1,1 @@
+**SigmaOS-ctrlaltdel** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-ctrlaltdel) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-ctrlaltdel/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
