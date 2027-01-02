@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [ctrlaltdel_Wiki](ctrlaltdel_Wiki.md) — SigmaOS-ctrlaltdel Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-ctrlaltdel — Development Plan
 
 ## Fleet
 
